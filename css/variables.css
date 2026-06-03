@@ -1,0 +1,71 @@
+/* =====================================================
+   variables.css — Custom properties, reset y base
+===================================================== */
+
+:root {
+  /* Paleta */
+  --color-primary:      #6c63ff;
+  --color-primary-dark: #5a52e0;
+  --color-success:      #2ecc71;
+  --color-error:        #e74c3c;
+  --color-dark:         #1a1a2e;
+  --color-dark-2:       #16213e;
+  --color-text:         #2d2d44;
+  --color-text-muted:   #6b6b8a;
+  --color-bg:           #f7f7ff;
+  --color-white:        #ffffff;
+  --color-border:       #ddddf0;
+
+  /* Tipografía */
+  --font-base: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --size-sm:   0.875rem;
+  --size-base: 1rem;
+  --size-lg:   1.125rem;
+  --size-xl:   1.5rem;
+  --size-2xl:  2rem;
+  --size-3xl:  3rem;
+
+  /* Espaciado */
+  --sp-xs:  0.25rem;
+  --sp-sm:  0.5rem;
+  --sp-md:  1rem;
+  --sp-lg:  1.5rem;
+  --sp-xl:  2rem;
+  --sp-2xl: 3rem;
+  --sp-3xl: 5rem;
+
+  /* Forma */
+  --radius:      0.5rem;
+  --radius-lg:   1rem;
+  --radius-full: 9999px;
+
+  /* Sombras */
+  --shadow-sm: 0 2px 8px  rgba(108,99,255,0.10);
+  --shadow-md: 0 4px 20px rgba(108,99,255,0.15);
+  --shadow-lg: 0 8px 40px rgba(108,99,255,0.20);
+
+  /* Misc */
+  --transition: all 0.3s ease;
+  --header-h:   68px;
+}
+
+/* Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-base);
+  font-size: var(--size-base);
+  color: var(--color-text);
+  background: var(--color-bg);
+  line-height: 1.6;
+}
+
+ul  { list-style: none; }
+a   { text-decoration: none; color: inherit; }
+img { max-width: 100%; display: block; }

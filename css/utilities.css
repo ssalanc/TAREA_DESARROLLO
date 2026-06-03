@@ -1,0 +1,63 @@
+/* =====================================================
+   utilities.css — Clases compartidas entre secciones
+===================================================== */
+
+.hidden { display: none !important; }
+
+/* Encabezado de sección reutilizable */
+.section-header {
+  text-align: center;
+  margin-bottom: var(--sp-2xl);
+}
+.section-header h2 {
+  font-size: clamp(1.4rem, 3vw, var(--size-2xl));
+  font-weight: 800;
+  color: var(--color-dark);
+  margin-bottom: var(--sp-sm);
+}
+.section-header p {
+  color: var(--color-text-muted);
+  font-size: var(--size-lg);
+}
+
+/* Botones globales */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.7rem 1.75rem;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  font-size: var(--size-base);
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: var(--transition);
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  color: var(--color-white);
+  border-color: var(--color-primary);
+}
+.btn-primary:hover {
+  background: var(--color-primary-dark);
+  border-color: var(--color-primary-dark);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+.btn-outline:hover {
+  background: var(--color-primary);
+  color: var(--color-white);
+  transform: translateY(-2px);
+}
+
+.inline-link {
+  color: var(--color-primary);
+  text-decoration: underline;
+}

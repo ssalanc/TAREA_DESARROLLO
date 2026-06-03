@@ -1,0 +1,19 @@
+/* =====================================================
+   animations.css — Keyframes y clases de animación
+===================================================== */
+
+@keyframes popIn {
+  from { transform: scale(0); opacity: 0; }
+  to   { transform: scale(1); opacity: 1; }
+}
+
+/* Fade-in al entrar al viewport (aplicado por ScrollAnimator) */
+.fade-in {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}

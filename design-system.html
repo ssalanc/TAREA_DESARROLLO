@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Design System — TechAcademy</title>
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/design-system.css" />
+</head>
+<body class="ds-body">
+
+  <!-- ================================================
+       SIDEBAR — navegación del design system
+  ================================================ -->
+  <aside class="ds-sidebar">
+    <div class="ds-sidebar__brand">
+      <svg class="logo-svg" viewBox="0 0 36 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="9 4 3 12 9 20"/>
+        <polyline points="27 4 33 12 27 20"/>
+        <line x1="22" y1="3" x2="14" y2="21"/>
+      </svg>
+      <span>Design System</span>
+    </div>
+
+    <nav class="ds-nav">
+      <p class="ds-nav__group">Tokens</p>
+      <a href="#colores"    class="ds-nav__link">Colores</a>
+      <a href="#tipografia" class="ds-nav__link">Tipografía</a>
+      <a href="#espaciado"  class="ds-nav__link">Espaciado</a>
+      <a href="#bordes"     class="ds-nav__link">Bordes y sombras</a>
+
+      <p class="ds-nav__group">Componentes</p>
+      <a href="#botones"    class="ds-nav__link">Botones</a>
+      <a href="#inputs"     class="ds-nav__link">Inputs</a>
+      <a href="#tarjetas"   class="ds-nav__link">Tarjetas</a>
+    </nav>
+
+    <a href="index.html" class="ds-back-link">← Volver al sitio</a>
+  </aside>
+
+  <!-- ================================================
+       MAIN — contenido del design system
+  ================================================ -->
+  <main class="ds-main">
+
+    <!-- Hero del design system -->
+    <header class="ds-hero">
+      <h1 class="ds-hero__title">Design System</h1>
+      <p class="ds-hero__desc">
+        Tokens visuales y componentes de <strong>TechAcademy</strong>.
+        Referencia para mantener consistencia en toda la interfaz.
+      </p>
+      <div class="ds-hero__meta">
+        <span class="ds-badge">v1.0</span>
+        <span class="ds-badge ds-badge--muted">css/variables.css</span>
+      </div>
+    </header>
+
+    <!-- ============================
+         SECCIÓN: COLORES
+    ============================= -->
+    <section id="colores" class="ds-section">
+      <h2 class="ds-section__title">Colores</h2>
+      <p class="ds-section__desc">
+        Paleta completa definida como custom properties en
+        <code class="ds-code">css/variables.css</code>.
+      </p>
+
+      <div class="ds-swatches">
+
+        <div class="ds-swatch">
+          <div class="ds-swatch__color" data-color="primary"></div>
+          <div class="ds-swatch__info">
+            <span class="ds-swatch__name">Primario</span>
+            <code class="ds-token">--color-primary</code>
+            <span class="ds-swatch__hex">#6c63ff</span>
+          </div>
+        </div>
+
+        <div class="ds-swatch">
+          <div class="ds-swatch__color" data-color="primary-dark"></div>
+          <div class="ds-swatch__info">
+            <span class="ds-swatch__name">Primario oscuro</span>
+            <code class="ds-token">--color-primary-dark</code>
+            <span class="ds-swatch__hex">#5a52e0</span>
+          </div>
+        </div>
+
+        <div class="ds-swatch">
+          <div class="ds-swatch__color" data-color="success"></div>
+          <div class="ds-swatch__info">
+            <span class="ds-swatch__name">Éxito</span>
+            <code class="ds-token">--color-success</code>
+            <span class="ds-swatch__hex">#2ecc71</span>
+          </div>
+        </div>
+
+        <div class="ds-swatch">
+          <div class="ds-swatch__color" data-color="error"></div>
+          <div class="ds-swatch__info">
+            <span class="ds-swatch__name">Error</span>
+            <code class="ds-token">--color-error</code>
+            <span class="ds-swatch__hex">#e74c3c</span>
+          </div>
+        </div>
+
+        <div class="ds-swatch">
+          <div class="ds-swatch__color" data-color="dark"></div>
+          <div class="ds-swatch__info">
+            <span class="ds-swatch__name">Oscuro</span>
+            <code class="ds-token">--color-dark</code>
+            <span class="ds-swatch__hex">#1a1a2e</span>
+          </div>
+        </div>
+
+        <div class="ds-swatch">
+          <div class="ds-swatch__color" data-color="text"></div>
+          <div class="ds-swatch__info">
+            <span class="ds-swatch__name">Texto</span>
+            <code class="ds-token">--color-text</code>
+            <span class="ds-swatch__hex">#2d2d44</span>
+          </div>
+        </div>
+
+        <div class="ds-swatch">
+          <div class="ds-swatch__color" data-color="text-muted"></div>
+          <div class="ds-swatch__info">
+            <span class="ds-swatch__name">Texto muted</span>
+            <code class="ds-token">--color-text-muted</code>
+            <span class="ds-swatch__hex">#6b6b8a</span>
+          </div>
+        </div>
+
+        <div class="ds-swatch">
+          <div class="ds-swatch__color ds-swatch__color--outlined" data-color="bg"></div>
+          <div class="ds-swatch__info">
+            <span class="ds-swatch__name">Fondo</span>
+            <code class="ds-token">--color-bg</code>
+            <span class="ds-swatch__hex">#f7f7ff</span>
+          </div>
+        </div>
+
+        <div class="ds-swatch">
+          <div class="ds-swatch__color ds-swatch__color--outlined" data-color="white"></div>
+          <div class="ds-swatch__info">
+            <span class="ds-swatch__name">Blanco</span>
+            <code class="ds-token">--color-white</code>
+            <span class="ds-swatch__hex">#ffffff</span>
+          </div>
+        </div>
+
+        <div class="ds-swatch">
+          <div class="ds-swatch__color ds-swatch__color--outlined" data-color="border"></div>
+          <div class="ds-swatch__info">
+            <span class="ds-swatch__name">Borde</span>
+            <code class="ds-token">--color-border</code>
+            <span class="ds-swatch__hex">#ddddf0</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================
+         SECCIÓN: TIPOGRAFÍA
+    ============================= -->
+    <section id="tipografia" class="ds-section">
+      <h2 class="ds-section__title">Tipografía</h2>
+      <p class="ds-section__desc">
+        Familia: <code class="ds-code">--font-base</code> — Segoe UI, system-ui.
+        Escala de tamaños y pesos usados en toda la interfaz.
+      </p>
+
+      <h3 class="ds-subsection">Tamaños</h3>
+      <div class="ds-type-scale">
+        <div class="ds-type-row">
+          <code class="ds-token">--size-3xl · 3rem</code>
+          <span class="ds-type-sample" data-size="3xl">TechAcademy</span>
+        </div>
+        <div class="ds-type-row">
+          <code class="ds-token">--size-2xl · 2rem</code>
+          <span class="ds-type-sample" data-size="2xl">TechAcademy</span>
+        </div>
+        <div class="ds-type-row">
+          <code class="ds-token">--size-xl · 1.5rem</code>
+          <span class="ds-type-sample" data-size="xl">TechAcademy</span>
+        </div>
+        <div class="ds-type-row">
+          <code class="ds-token">--size-lg · 1.125rem</code>
+          <span class="ds-type-sample" data-size="lg">TechAcademy</span>
+        </div>
+        <div class="ds-type-row">
+          <code class="ds-token">--size-base · 1rem</code>
+          <span class="ds-type-sample" data-size="base">TechAcademy</span>
+        </div>
+        <div class="ds-type-row">
+          <code class="ds-token">--size-sm · 0.875rem</code>
+          <span class="ds-type-sample" data-size="sm">TechAcademy</span>
+        </div>
+      </div>
+
+      <h3 class="ds-subsection">Pesos</h3>
+      <div class="ds-weights">
+        <div class="ds-weight-item">
+          <span class="ds-weight-sample" data-weight="400">Aa</span>
+          <code class="ds-token">400 — Regular</code>
+        </div>
+        <div class="ds-weight-item">
+          <span class="ds-weight-sample" data-weight="600">Aa</span>
+          <code class="ds-token">600 — Semibold</code>
+        </div>
+        <div class="ds-weight-item">
+          <span class="ds-weight-sample" data-weight="700">Aa</span>
+          <code class="ds-token">700 — Bold</code>
+        </div>
+        <div class="ds-weight-item">
+          <span class="ds-weight-sample" data-weight="800">Aa</span>
+          <code class="ds-token">800 — Extrabold</code>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================
+         SECCIÓN: ESPACIADO
+    ============================= -->
+    <section id="espaciado" class="ds-section">
+      <h2 class="ds-section__title">Espaciado</h2>
+      <p class="ds-section__desc">
+        Escala usada en <code class="ds-code">padding</code>,
+        <code class="ds-code">margin</code> y <code class="ds-code">gap</code>.
+      </p>
+
+      <div class="ds-space-list">
+        <div class="ds-space-row">
+          <code class="ds-token ds-token--fixed">--sp-xs · 0.25rem</code>
+          <div class="ds-space-bar" data-space="xs"></div>
+        </div>
+        <div class="ds-space-row">
+          <code class="ds-token ds-token--fixed">--sp-sm · 0.5rem</code>
+          <div class="ds-space-bar" data-space="sm"></div>
+        </div>
+        <div class="ds-space-row">
+          <code class="ds-token ds-token--fixed">--sp-md · 1rem</code>
+          <div class="ds-space-bar" data-space="md"></div>
+        </div>
+        <div class="ds-space-row">
+          <code class="ds-token ds-token--fixed">--sp-lg · 1.5rem</code>
+          <div class="ds-space-bar" data-space="lg"></div>
+        </div>
+        <div class="ds-space-row">
+          <code class="ds-token ds-token--fixed">--sp-xl · 2rem</code>
+          <div class="ds-space-bar" data-space="xl"></div>
+        </div>
+        <div class="ds-space-row">
+          <code class="ds-token ds-token--fixed">--sp-2xl · 3rem</code>
+          <div class="ds-space-bar" data-space="2xl"></div>
+        </div>
+        <div class="ds-space-row">
+          <code class="ds-token ds-token--fixed">--sp-3xl · 5rem</code>
+          <div class="ds-space-bar" data-space="3xl"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================
+         SECCIÓN: BORDES Y SOMBRAS
+    ============================= -->
+    <section id="bordes" class="ds-section">
+      <h2 class="ds-section__title">Bordes y Sombras</h2>
+
+      <h3 class="ds-subsection">Border Radius</h3>
+      <div class="ds-radius-grid">
+        <div class="ds-radius-item">
+          <div class="ds-radius-preview" data-radius="base"></div>
+          <code class="ds-token">--radius · 0.5rem</code>
+        </div>
+        <div class="ds-radius-item">
+          <div class="ds-radius-preview" data-radius="lg"></div>
+          <code class="ds-token">--radius-lg · 1rem</code>
+        </div>
+        <div class="ds-radius-item">
+          <div class="ds-radius-preview" data-radius="full"></div>
+          <code class="ds-token">--radius-full · 9999px</code>
+        </div>
+      </div>
+
+      <h3 class="ds-subsection">Sombras</h3>
+      <div class="ds-shadow-grid">
+        <div class="ds-shadow-item" data-shadow="sm">
+          <code class="ds-token">--shadow-sm</code>
+        </div>
+        <div class="ds-shadow-item" data-shadow="md">
+          <code class="ds-token">--shadow-md</code>
+        </div>
+        <div class="ds-shadow-item" data-shadow="lg">
+          <code class="ds-token">--shadow-lg</code>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================
+         SECCIÓN: BOTONES
+    ============================= -->
+    <section id="botones" class="ds-section">
+      <h2 class="ds-section__title">Botones</h2>
+      <p class="ds-section__desc">
+        Definidos en <code class="ds-code">css/utilities.css</code>.
+        Clase base <code class="ds-code">.btn</code> + variante.
+      </p>
+
+      <div class="ds-preview">
+        <button class="btn btn-primary">btn-primary</button>
+        <button class="btn btn-outline">btn-outline</button>
+      </div>
+
+      <div class="ds-token-row">
+        <code class="ds-token">.btn.btn-primary</code>
+        <code class="ds-token">.btn.btn-outline</code>
+      </div>
+    </section>
+
+    <!-- ============================
+         SECCIÓN: INPUTS
+    ============================= -->
+    <section id="inputs" class="ds-section">
+      <h2 class="ds-section__title">Inputs</h2>
+      <p class="ds-section__desc">
+        Los 5 tipos del formulario con sus estados.
+        Estilos en <code class="ds-code">css/form.css</code>.
+      </p>
+
+      <div class="ds-inputs-grid">
+
+        <div class="ds-input-block">
+          <p class="ds-input-label"><code class="ds-token">type="text"</code> — default</p>
+          <div class="form-group">
+            <input type="text" placeholder="Nombre completo" />
+          </div>
+        </div>
+
+        <div class="ds-input-block">
+          <p class="ds-input-label"><code class="ds-token">type="email"</code> — válido</p>
+          <div class="form-group">
+            <input type="email" value="usuario@ejemplo.com" class="is-valid" readonly />
+          </div>
+        </div>
+
+        <div class="ds-input-block">
+          <p class="ds-input-label"><code class="ds-token">type="password"</code> — inválido</p>
+          <div class="form-group">
+            <input type="password" value="123" class="is-invalid" readonly />
+            <span class="error-msg">Mínimo 8 caracteres.</span>
+          </div>
+        </div>
+
+        <div class="ds-input-block">
+          <p class="ds-input-label"><code class="ds-token">type="radio"</code></p>
+          <div class="form-group">
+            <div class="radio-group">
+              <label class="radio-label">
+                <input type="radio" name="ds-nivel" value="a" checked /> Principiante
+              </label>
+              <label class="radio-label">
+                <input type="radio" name="ds-nivel" value="b" /> Intermedio
+              </label>
+              <label class="radio-label">
+                <input type="radio" name="ds-nivel" value="c" /> Avanzado
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="ds-input-block">
+          <p class="ds-input-label"><code class="ds-token">type="checkbox"</code></p>
+          <div class="form-group">
+            <label class="checkbox-label terms-label">
+              <input type="checkbox" checked />
+              Acepto los términos y condiciones
+            </label>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================
+         SECCIÓN: TARJETAS
+    ============================= -->
+    <section id="tarjetas" class="ds-section">
+      <h2 class="ds-section__title">Tarjetas</h2>
+      <p class="ds-section__desc">Componentes definidos en <code class="ds-code">css/courses.css</code> y <code class="ds-code">css/hero.css</code>.</p>
+
+      <h3 class="ds-subsection">Course card — <code class="ds-token">.course-card</code></h3>
+      <div class="ds-preview">
+        <article class="course-card ds-card-constrained">
+          <div class="course-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+            </svg>
+          </div>
+          <h3>JavaScript</h3>
+          <p class="course-desc">Interactividad y lógica para tus páginas web.</p>
+          <button class="btn-toggle">Ver más</button>
+        </article>
+      </div>
+
+      <h3 class="ds-subsection">Stat card — <code class="ds-token">.stat-card</code></h3>
+      <div class="ds-preview ds-preview--dark">
+        <div class="stat-card">
+          <span class="stat-number">+500</span>
+          <span class="stat-label">Estudiantes</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">12</span>
+          <span class="stat-label">Cursos</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">98%</span>
+          <span class="stat-label">Satisfacción</span>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+</body>
+</html>

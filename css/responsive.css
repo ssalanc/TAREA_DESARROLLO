@@ -1,0 +1,61 @@
+/* =====================================================
+   responsive.css — Media queries (mobile-first ajustes)
+===================================================== */
+
+/* ---- Tablet y menor ---- */
+@media (max-width: 768px) {
+  :root {
+    --sp-xl:  1.25rem;
+    --sp-2xl: 2rem;
+    --sp-3xl: 3rem;
+  }
+
+  /* Hamburger visible */
+  .hamburger { display: flex; }
+
+  /* Nav como panel desplegable */
+  .main-nav {
+    position: fixed;
+    top: var(--header-h);
+    inset-inline: 0;
+    background: var(--color-white);
+    padding: var(--sp-xl);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-110%);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    z-index: 199;
+  }
+  .main-nav.open {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: all;
+  }
+  .nav-list {
+    flex-direction: column;
+    gap: var(--sp-lg);
+  }
+
+  /* Hero */
+  .hero-section { gap: var(--sp-2xl); }
+  .hero-stats   { gap: var(--sp-md); }
+  .stat-card    { min-width: 100px; padding: var(--sp-md) var(--sp-lg); }
+
+  /* Cursos: una columna */
+  .course-card  { max-width: 100%; }
+
+  /* Formulario */
+  .form-actions  { justify-content: stretch; }
+  .form-actions .btn { flex: 1; }
+
+  /* Footer: columna */
+  .footer-inner { flex-direction: column; gap: var(--sp-xl); }
+}
+
+/* ---- Móvil pequeño ---- */
+@media (max-width: 480px) {
+  form          { padding: var(--sp-lg); }
+  .hero-title   { font-size: 1.75rem; }
+  .hero-buttons { flex-direction: column; align-items: center; }
+}

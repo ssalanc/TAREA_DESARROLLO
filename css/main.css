@@ -1,0 +1,14 @@
+/* =====================================================
+   main.css — Punto de entrada de estilos
+   Importa todos los módulos CSS en orden de cascada.
+===================================================== */
+
+@import './variables.css';
+@import './utilities.css';
+@import './layout.css';
+@import './hero.css';
+@import './courses.css';
+@import './form.css';
+@import './footer.css';
+@import './animations.css';
+@import './responsive.css';
